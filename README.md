@@ -7,10 +7,6 @@
 [![website](./images/linkedin.png)](https://www.linkedin.com/in/maciej-klonicki/)
 &nbsp;&nbsp;
 
-## Website:
-[![website](./images/ux.png)](https://www.maciejklonicki.org)
-&nbsp;&nbsp;
-
 ### Languages and Tools:
 <img align="left" alt="Java" width="40px" height="40px" src="./images/java.png" style="padding-right:10px;" />
 <img align="left" alt="Spring"width="40px" height="40px" src="./images/spring.svg" style="padding-right:10px;" />
